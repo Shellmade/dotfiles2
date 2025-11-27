@@ -1,0 +1,249 @@
+/*
+ * vim: ft=less
+ */
+
+@define-color cc-bg #000000;
+@define-color noti-border-color #FFFFFF;
+@define-color noti-bg #1A1A1A;
+@define-color noti-bg-darker #000000;
+@define-color noti-bg-hover #333333;
+@define-color noti-bg-focus #333333;
+@define-color noti-close-bg #FFFFFF;
+@define-color noti-close-bg-hover #CCCCCC;
+@define-color text-color #FFFFFF;
+@define-color text-color-disabled #9a9996;
+@define-color bg-selected #FFFFFF;
+
+* {
+  font-family: "Adwaita Sans", "Font Awesome 6 Free";
+  font-weight: 700;
+}
+
+.control-center .notification-row:focus,
+.control-center .notification-row:hover {
+  opacity: 1;
+  background: @noti-bg-darker;
+}
+
+.notification-row {
+  outline: none;
+  margin: 10px;
+  padding: 0;
+}
+
+.notification {
+  background: transparent;
+  padding: 0;
+  margin: 0px;
+}
+
+.notification-content {
+  background: #1A1A1A;
+  padding: 10px;
+  border-radius: 0.4em;
+  border: 2px solid #FFFFFF;
+  margin: 0;
+  box-shadow: none;
+}
+
+.close-button {
+  background: @noti-close-bg;
+  color: #000000;
+  text-shadow: none;
+  padding: 0;
+  border-radius: 100%;
+  margin-top: 5px;
+  margin-right: 5px;
+  box-shadow: none;
+  border: none;
+  min-width: 24px;
+  min-height: 24px;
+}
+
+.close-button:hover {
+  box-shadow: none;
+  background: @noti-close-bg-hover;
+  transition: all 0.15s ease-in-out;
+  border: none;
+}
+
+.notification-default-action,
+.notification-action {
+  padding: 4px;
+  margin: 0;
+  box-shadow: none;
+  background: transparent;
+  border: none;
+  color: @text-color;
+}
+
+.notification-default-action:hover,
+.notification-action:hover {
+  -gtk-icon-effect: none;
+  background: @noti-bg-hover;
+}
+
+.notification-default-action {
+  border-radius: 0.4em;
+}
+
+/* When alternative actions are visible */
+.notification-default-action:not(:only-child) {
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+
+.notification-action {
+  border-radius: 0.4em;
+  color: @text-color;
+  background: @noti-bg;
+  border: 1px solid @noti-border-color;
+  margin-top: 10px;
+}
+
+.notification-action:hover {
+  background: @noti-bg-hover;
+}
+
+.image {
+  border-radius: 0.4em;
+  margin-right: 10px;
+}
+
+.summary {
+  font-size: 16px;
+  font-weight: 700;
+  background: transparent;
+  color: @text-color;
+  text-shadow: none;
+}
+
+.time {
+  font-size: 12px;
+  font-weight: 700;
+  background: transparent;
+  color: #CCCCCC;
+  text-shadow: none;
+  margin-right: 18px;
+}
+
+.body {
+  font-size: 14px;
+  font-weight: 400;
+  background: transparent;
+  color: @text-color;
+  text-shadow: none;
+}
+
+.control-center {
+  background: #000000;
+  border: 2px solid #FFFFFF;
+  border-radius: 0.4em;
+  box-shadow: none;
+}
+
+.control-center-list {
+  background: transparent;
+}
+
+.control-center-list-placeholder {
+  opacity: 0.5;
+}
+
+.floating-notifications {
+  background: transparent;
+}
+
+/* Window behind floating notifications */
+.blank-window {
+  background: transparent;
+}
+
+.widget-title {
+  color: @text-color;
+  background: @noti-bg;
+  padding: 5px 10px;
+  margin: 10px 10px 5px 10px;
+  font-size: 1.5rem;
+  border-radius: 0.4em;
+  font-weight: 700;
+}
+
+.widget-title > button {
+  font-size: 1rem;
+  color: @text-color;
+  text-shadow: none;
+  background: @noti-bg;
+  box-shadow: none;
+  border-radius: 0.4em;
+}
+
+.widget-title > button:hover {
+  background: @noti-bg-hover;
+}
+
+.widget-dnd {
+  background: @noti-bg;
+  padding: 5px 10px;
+  margin: 5px 10px 10px 10px;
+  border-radius: 0.4em;
+  font-size: 1.1rem;
+  color: @text-color;
+  font-weight: 700;
+}
+
+.widget-dnd > switch {
+  border-radius: 0.4em;
+  background: @noti-bg-hover;
+}
+
+.widget-dnd > switch:checked {
+  background: @bg-selected;
+}
+
+.widget-dnd > switch slider {
+  background: @text-color;
+  border-radius: 0.4em;
+}
+
+.widget-dnd > switch:checked slider {
+  background: #000000;
+  border-radius: 0.4em;
+}
+
+.widget-label {
+  margin: 10px 10px 5px 10px;
+}
+
+.widget-label > label {
+  font-size: 1.1rem;
+  color: @text-color;
+  font-weight: 700;
+}
+
+.widget-mpris {
+  color: @text-color;
+  background: @noti-bg;
+  padding: 5px 10px;
+  margin: 5px 10px 5px 10px;
+  border-radius: 0.4em;
+}
+
+.widget-mpris > box > button {
+  border-radius: 0.4em;
+}
+
+.widget-mpris-player {
+  padding: 5px 10px;
+  margin: 10px;
+}
+
+.widget-mpris-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.widget-mpris-subtitle {
+  font-size: 1.1rem;
+  font-weight: 400;
+}
